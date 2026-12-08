@@ -149,6 +149,7 @@
   "https://tldr.tech/ai/2026-12-03",
   "https://tldr.tech/ai/2026-12-04",
   "https://tldr.tech/ai/2026-12-07",
+  "https://tldr.tech/ai/2026-12-08",
   "https://www.latent.space/p/aeo",
   "https://www.latent.space/p/ahmad-osman-local-ai",
   "https://www.latent.space/p/aiewf-daily-dispatch-agency",
@@ -303,10 +304,13 @@
   "urn:latent-space:post:pod_ep_01a23f3d-c179-7886-a294-334b61bfce00",
   "urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55",
   "urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971",
+  "urn:latent-space:post:pod_ep_01a252aa-c85c-708e-b8aa-620c9f56ea67",
+  "urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
   "urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
   "urn:latent-space:post:post_0e68157c-dcc4-4cb1-b11a-0d563d6bcc86",
   "urn:latent-space:post:post_16b7c005-6ab8-4b06-8b1e-8f29a24d706e",
   "urn:latent-space:post:post_16c84c46-b1fe-478a-8919-437f0bb0ddf7",
+  "urn:latent-space:post:post_1866c78e-ba56-4c8d-83d6-57bf78bfd069",
   "urn:latent-space:post:post_1866fd28-0c9b-4270-b4c4-208e0ee9626e",
   "urn:latent-space:post:post_211d308e-4494-4480-adc1-9d69c85efd19",
   "urn:latent-space:post:post_3049d28e-7e21-4f4e-9f4b-ff63b89ebd0d",
@@ -356,5 +360,6 @@
   "urn:latent-space:post:post_f42d43bf-dd23-4475-b625-93262d8e7d3a",
   "urn:latent-space:post:post_f6bfef19-e48a-4a0a-a73a-8361a44fe6a9",
   "urn:latent-space:post:post_fcc20518-eac9-4dc4-adce-9fbb651c1af9",
-  "urn:latent-space:post:post_fd221542-e3ff-41a0-bb96-ef372fda447e"
+  "urn:latent-space:post:post_fd221542-e3ff-41a0-bb96-ef372fda447e",
+  "urn:latent-space:post:post_ff00c45e-4779-48bf-a627-fd8f6f585f5e"
 ]
